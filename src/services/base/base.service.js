@@ -7,9 +7,7 @@ class BaseService {
     this.repository = repository;
   }
 
-    // Métodos para manejar la lógica de negocio
-
-    // Método para crear un nuevo registro
+  // Método para crear un nuevo registro
   async create(data) {
     // Utiliza el repositorio para crear un nuevo registro
     // y maneja errores con catchError

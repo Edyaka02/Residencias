@@ -1,9 +1,9 @@
 class BaseController {
   constructor(service, entityName) {
-    this.service = service;
+    this.service = service;       
     this.entityName = entityName;
   }
-
+  
   create = async (req, reply) => {
     try {
       const result = await this.service.create(req.body);

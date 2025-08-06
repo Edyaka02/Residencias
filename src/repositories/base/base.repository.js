@@ -7,8 +7,8 @@ class BaseRepository {
   }
 
   async create(data) {
-    const fields = Object.keys(data);
-    const values = Object.values(data);
+    const fields = Object.keys(data); //
+    const values = Object.values(data); //
     const placeholders = values.map(() => "?").join(", ");
 
     await sequelize.query(

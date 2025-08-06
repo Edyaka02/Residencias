@@ -1,8 +1,9 @@
 export function createRoutes(config) {
+  // Desestructuración de la configuración
   const { controller, middleware, entityName, routes = {} } = config;
 
   return async function (fastify, opts) {
-    const mw = fastify[middleware];
+    const mw = fastify[middleware]; // Middleware para validaciones
 
     // CRUD estándar
     if (routes.create !== false) {
